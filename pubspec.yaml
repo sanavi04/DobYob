@@ -1,0 +1,48 @@
+name: dobyob_1
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  intl_phone_field: ^3.2.0
+  font_awesome_flutter: ^10.12.0
+  http: ^1.6.0
+  file_picker: ^10.3.6
+  image_picker: ^1.2.1
+  flutter_contacts: ^1.1.9+2
+  permission_handler: ^12.0.1
+  shared_preferences: ^2.5.4
+  country_picker: ^2.0.27
+  intl: ^0.20.2
+  firebase_core: ^4.2.1
+  firebase_messaging: ^16.0.4
+  cached_network_image: ^3.4.1
+  googleapis_auth: ^2.0.0
+  flutter_local_notifications: ^20.1.0
+  flutter_launcher_icons: ^0.14.4
+  share_plus: ^12.0.1
+  url_launcher: ^6.3.2
+  app_links: ^6.4.1
+  timezone: ^0.10.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/          # 🔥 सगळे images एकत्र (FOLDER)
+
+flutter_launcher_icons: 
+  android: true
+  ios: true
+  image_path: "assets/images/dobyob_logo.png"  # 🔥 App Icon
